@@ -1,1 +1,169 @@
 
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Manager - Kendi Futbol Hikâyeni Yaz</title>
+<meta name="description" content="The Manager ile kendi futbol kariyerini yönet. Kadronu kur, transferleri yap ve zirveye ulaş.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#07110d;color:#fff}
+a{text-decoration:none;color:inherit}
+header{height:76px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:#08150f;border-bottom:1px solid #ffffff12;position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:900;letter-spacing:1px}
+.logo img{width:48px;height:48px;object-fit:contain}
+nav{display:flex;gap:28px;font-size:14px;color:#c7d5cc}
+nav a:hover{color:#39db83}
+.hero{min-height:650px;display:flex;align-items:center;padding:90px 10%;position:relative;background:linear-gradient(90deg,#06120df2,#06120dba,#06120d70),url('stadyum.jpg') center/cover no-repeat}
+.hero-content{max-width:700px}
+.tag{color:#39db83;font-size:13px;font-weight:bold;letter-spacing:3px;margin-bottom:22px}
+h1{font-size:clamp(48px,7vw,82px);line-height:1.05;font-weight:900;margin-bottom:25px}
+h1 span{color:#39db83}
+.hero p{font-size:18px;color:#c5d1ca;line-height:1.7;max-width:570px;margin-bottom:35px}
+.buttons{display:flex;gap:15px;flex-wrap:wrap}
+.btn{padding:16px 25px;border-radius:7px;font-weight:bold;font-size:14px;display:inline-block;transition:.2s}
+.btn-green{background:#24bd6c;color:#04150c}
+.btn-green:hover{background:#42e68b;transform:translateY(-3px)}
+.btn-outline{border:1px solid #ffffff55;color:white}
+.btn-outline:hover{border-color:#39db83;color:#39db83}
+section{padding:90px 10%}
+.section-tag{color:#39db83;font-size:12px;letter-spacing:3px;font-weight:bold;margin-bottom:15px}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:20px}
+.section-desc{color:#aab9b0;line-height:1.8;max-width:650px}
+.about{background:#0b1912}
+.features{background:#07110d}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px}
+.feature{background:#102219;border:1px solid #ffffff10;padding:30px;border-radius:12px;transition:.2s}
+.feature:hover{transform:translateY(-5px);border-color:#28c87566}
+.feature-icon{font-size:28px;margin-bottom:20px}
+.feature h3{font-size:18px;margin-bottom:12px}
+.feature p{color:#aab9b0;font-size:14px;line-height:1.7}
+.gallery{background:#0b1912}
+.gallery-box{margin-top:35px;min-height:220px;border:1px dashed #ffffff35;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;color:#9aaca0;line-height:1.8}
+.download{background:linear-gradient(135deg,#102b1c,#07110d);text-align:center}
+.download .section-desc{margin:0 auto 30px}
+.android{display:inline-block;margin-top:10px;padding:19px 45px;background:#25c875;color:#04150c;border-radius:8px;font-weight:900;letter-spacing:1px}
+.android.disabled{background:#34463b;color:#b8c7bd;cursor:not-allowed}
+.download small{display:block;color:#91a398;margin-top:18px}
+footer{padding:30px 10%;background:#050d08;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:#819187;font-size:13px}
+footer strong{color:#39db83}
+@media(max-width:750px){
+header{padding:0 5%;height:68px}
+.logo{font-size:18px}
+.logo img{width:40px;height:40px}
+nav{gap:12px;font-size:11px}
+.hero{padding:80px 7%;min-height:590px}
+.hero p{font-size:16px}
+section{padding:70px 7%}
+.feature-grid{grid-template-columns:1fr}
+footer{padding:25px 7%}
+}
+@media(max-width:420px){
+nav{gap:9px;font-size:10px}
+.logo{font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<a href="#" class="logo">
+<img src="logo.png" alt="The Manager Logo">
+THE MANAGER
+</a>
+<nav>
+<a href="#about">Oyun</a>
+<a href="#features">Özellikler</a>
+<a href="#gallery">Görseller</a>
+<a href="#download">İndir</a>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<div class="hero-content">
+<div class="tag">FUTBOLUN KONTROLÜ SENDE</div>
+<h1>Kendi futbol<br><span>hikâyeni yaz.</span></h1>
+<p>Kulübünü seç, kadronu oluştur, transferlerini yönet ve takımını zirveye taşı. Futbol dünyasında kendi izini bırakma zamanı.</p>
+<div class="buttons">
+<a href="#about" class="btn btn-green">OYUNU KEŞFET</a>
+<a href="#download" class="btn btn-outline">YAKINDA İNDİR</a>
+</div>
+</div>
+</div>
+
+<section class="about" id="about">
+<div class="section-tag">THE MANAGER DÜNYASI</div>
+<h2>Bir takım. Bir hedef. Bir hikâye.</h2>
+<p class="section-desc">The Manager, futbolun saha dışındaki heyecanını yaşamanı sağlayan bir futbol menajerlik oyunudur. Takımının geleceğine sen karar ver. Doğru oyuncuları bul, kadronu güçlendir ve başarıya ulaş.</p>
+</section>
+
+<section class="features" id="features">
+<div class="section-tag">KONTROL SENDE</div>
+<h2>Menajerliğin her detayı.</h2>
+<p class="section-desc">Kulübünü yönetirken ihtiyacın olan sistemler seni bekliyor.</p>
+
+<div class="feature-grid">
+<div class="feature">
+<div class="feature-icon">⚽</div>
+<h3>Kadro Yönetimi</h3>
+<p>İlk 11'ini belirle, oyuncularını düzenle ve takımının en iyi hâlini oluştur.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">💰</div>
+<h3>Transfer Pazarı</h3>
+<p>Yeni yıldızları keşfet, transfer teklifleri yap ve kadronu güçlendir.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">🔎</div>
+<h3>Oyuncu İzleme</h3>
+<p>Geleceğin yıldızlarını araştır ve gözlemci raporlarını takip et.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">🏆</div>
+<h3>Ligler ve Kupalar</h3>
+<p>Lig mücadelelerine katıl, kupaları kazan ve tarih yaz.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">📊</div>
+<h3>Finans Yönetimi</h3>
+<p>Kulübünün bütçesini yönet ve ekonomik kararlarını dikkatli ver.</p>
+</div>
+<div class="feature">
+<div class="feature-icon">📅</div>
+<h3>Kariyer Sistemi</h3>
+<p>Sezonları ilerlet, kararlarının sonuçlarını gör ve kendi kariyerini oluştur.</p>
+</div>
+</div>
+</section>
+
+<section class="gallery" id="gallery">
+<div class="section-tag">OYUNDAN GÖRÜNTÜLER</div>
+<h2>The Manager'ı keşfet.</h2>
+<p class="section-desc">Oyunun gerçek ekran görüntüleri çok yakında burada olacak.</p>
+<div class="gallery-box">
+<div>
+<strong>OYUN İÇİ GÖRSELLER YAKINDA</strong><br>
+Yeni görüntüler eklendikçe bu alan güncellenecek.
+</div>
+</div>
+</section>
+
+<section class="download" id="download">
+<div class="section-tag">ÇOK YAKINDA</div>
+<h2>Menajerlik yolculuğun başlıyor.</h2>
+<p class="section-desc">The Manager, Android cihazlar için hazırlanıyor. Yayınlandığında buradan indirebileceksin.</p>
+<span class="android disabled">ÇOK YAKINDA</span>
+<small>Platform: Android</small>
+</section>
+</main>
+
+<footer>
+<div><strong>THE MANAGER</strong> — Kendi futbol hikâyeni yaz.</div>
+<div>© 2026 The Manager. Tüm hakları saklıdır.</div>
+</footer>
+
+</body>
+</html>
